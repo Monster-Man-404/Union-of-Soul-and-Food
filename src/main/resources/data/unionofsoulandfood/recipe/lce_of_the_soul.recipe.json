@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "unionofsoulandfood:soul"
+    },
+    {
+      "item": "minecraft:frosted_ice"
+    },
+    {
+      "item": "minecraft:stick"
+    }
+  ],
+  "result": {
+    "id": "unionofsoulandfood:lce_of_the_soul"
+  }
+}
